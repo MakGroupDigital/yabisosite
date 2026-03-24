@@ -1,0 +1,34 @@
+{
+  "name": "Ya Biso RDC - Super-App Congolaise",
+  "short_name": "Ya Biso",
+  "description": "La première super-app 100% congolaise pour réserver restaurants, hôtels, taxis et plus en RDC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#003366",
+  "theme_color": "#FF8800",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo-source.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "travel", "food"],
+  "lang": "fr",
+  "dir": "ltr",
+  "scope": "/",
+  "screenshots": [
+    {
+      "src": "/screenshot1.png",
+      "sizes": "540x720",
+      "type": "image/png"
+    },
+    {
+      "src": "/screenshot2.png",
+      "sizes": "540x720",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Ya Biso RDC",
+  "description": "La super-app congolaise pour explorer, réserver et commander en toute simplicité.",
+  "requestFramePermissions": ["geolocation"]
+}
